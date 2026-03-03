@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.3.11520.95 d18.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mabingnay_Activity_2", "Mabingnay_Activity_2.csproj", "{529F23D4-6D46-486C-81F7-C5DF5EDB92DE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{529F23D4-6D46-486C-81F7-C5DF5EDB92DE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{529F23D4-6D46-486C-81F7-C5DF5EDB92DE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{529F23D4-6D46-486C-81F7-C5DF5EDB92DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{529F23D4-6D46-486C-81F7-C5DF5EDB92DE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E700C49C-DF16-4211-AEC7-35CB363C7246}
+	EndGlobalSection
+EndGlobal
